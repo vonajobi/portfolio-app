@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { CaseStudyFrame } from "@/app/components/layout/caseStudyFrame";
-import { getProject, nextProject, projects } from "@/app/projects/data";
+import { getProject, projects } from "@/app/projects/data";
 import type { Media } from "@/app/projects/types";
 import { FiArrowUpRight } from 'react-icons/fi'
 import Gallery from "@/app/components/layout/gallery";

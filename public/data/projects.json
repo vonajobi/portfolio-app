@@ -1,7 +1,19 @@
 [
     {
         
-        "_id": 9,
+        "_id": 7,
+        "title": "PLC Summerr",
+        "role": "3D Fabricator",
+        "tags": [" 3D Modeling", "3D Printing", "Teaching"],
+        "description": "A summer program teaching kids about footwear.",
+        "link": "/projects/plc-summer",
+        "media": "/assets/projects/plc_summer/MU0A0267_1.jpeg",
+        "type": "image",
+        "category": "design"
+    },
+    {
+        
+        "_id": 6,
         "title": "Detty December Pack",
         "role": "CMD Designer",
         "tags": ["Product", "Brand"],
@@ -13,7 +25,7 @@
     },
     {
         
-        "_id": 1,
+        "_id": 5,
         "title": "Crushies",
         "role": "Designer & 3D modeler",
         "tags": ["Product"," 3D Modeling", "Packaging"],
@@ -25,7 +37,7 @@
     },
        
     {
-        "_id": 3,
+        "_id": 4,
         "title": "Child's Play",
         "role": "3D artist",
         "tags": ["3D"," Storytelling", "Environment"],
@@ -38,7 +50,7 @@
     },
     
     {
-        "_id": 4,
+        "_id": 3,
         "title": "H-Blocks",
         "role": "Product designer",
         "tags": ["Product"," Industrial", "Research"],
@@ -50,7 +62,7 @@
     },
     {
         
-        "_id": 6,
+        "_id": 2,
         "title": "Music Reactor Demo",
         "role": "Creative Developer",
         "tags": ["Interaction"," Creative Code"],
@@ -62,7 +74,7 @@
     },
     {
         
-        "_id": 8,
+        "_id": 1,
         "title": "Intuitive Paper",
         "role": "UI designer & Developer",
         "tags": ["Product"," UI/UX", "Full-stack"],
