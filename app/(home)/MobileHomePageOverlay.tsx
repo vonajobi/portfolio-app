@@ -1,17 +1,14 @@
 import {FaRegHandPeace} from 'react-icons/fa'
 import { Handjet } from 'next/font/google'
 
-const handjet = Handjet({subsets:['latin'], weight:['900']})
-
 export const HomePageOverlay = ()=>{
     return(
         <>
-        <div className={` ${handjet.className} 
+        <div className={` font-display
                           uppercase
                           font-bold
                           text-center
-                          text-[5.8rem]
-                          font-mono
+                          text-[4rem]
                           tracking-widest
                           leading-none
                           mb-6 `}                  
@@ -37,7 +34,7 @@ export const HomePageOverlay = ()=>{
               <span className='text-[#cc99cc]'>j</span> 
               <span className='text-[#6699cc]'>O</span> 
               <span className='text-[#f2777a]'>b</span> 
-              <span className='text-[#99cc99]'>i.</span> 
+              <span className='text-[#99cc99]'>i</span> 
               {/* <span className='text-white/75'>{`]`}</span> */}
             </div>    
           </div>

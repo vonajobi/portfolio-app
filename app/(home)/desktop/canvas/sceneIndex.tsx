@@ -76,7 +76,7 @@ const SceneIndex = (props: any) => {
 }
 
 
-const FONT = '/assets/fonts/Rubik_80s_Fade/Rubik80sFade-Regular.ttf';
+const FONT = '/assets/fonts/redaction/Redaction_2_001/OTF/Redaction50-Bold.otf';
 const easeOut = (x: number) => 1 - Math.pow(1 - x, 3);
 
 const CyclingTitle = ({
@@ -93,6 +93,7 @@ const CyclingTitle = ({
   const group = useRef<THREE.Group>(null);
   const layers = useRef<any[]>([]);
   const fit = useRef(1);
+  const wordWidths = useRef(new Map<string, number>());
   const clock = useRef(0);
 
   const reduceMotion = useMemo(
@@ -100,17 +101,27 @@ const CyclingTitle = ({
     []
   );
 
-  const fontSize = viewport.width / 4;
+  const fontSize = 500;
   // visible width at the title's depth (z = -8), with a little margin
   const maxWidth = viewport.getCurrentViewport(camera, [0, 0, -8]).width * 0.9;
 
-  // shrink long words so they stay on screen
-  const measure = (t: any) => {
+  // Use one scale for every word, based on the widest word.
+  const updateFit = () => {
+    if (!words.every((item) => wordWidths.current.has(item))) return;
+    const widest = Math.max(...words.map((item) => wordWidths.current.get(item) ?? 0));
+    fit.current = widest > maxWidth ? maxWidth / widest : 1;
+  };
+
+  const measure = (word: string, t: any) => {
     const b = t.textRenderInfo?.blockBounds; // [minX, minY, maxX, maxY]
     if (!b) return;
     const w = b[2] - b[0];
-    fit.current = w > maxWidth ? maxWidth / w : 1;
+    if (w <= 0) return;
+    wordWidths.current.set(word, w);
+    updateFit();
   };
+
+  useEffect(updateFit, [maxWidth, words]);
 
   useFrame((_, dt) => {
     if (reduceMotion || !group.current) return; // reduced motion: first word, no cycling
@@ -136,8 +147,7 @@ const CyclingTitle = ({
       alpha = 0;
       setIndex((i) => (i + 1) % words.length);
     }
-
-    group.current.position.y = slide * fontSize * 0.25;
+    group.current.position.y = slide * fontSize * 0.25 * fit.current;
     group.current.scale.setScalar(fit.current);
     layers.current.forEach((l) => {
       if (l) l.fillOpacity = alpha;
@@ -154,7 +164,7 @@ const CyclingTitle = ({
         anchorX="center"
         anchorY="middle"
         material-toneMapped={false}
-        onSync={measure}
+        onSync={(text) => measure(words[index], text)}
       >
         {words[index]}
         <meshBasicMaterial color="#DEE7E7" />
@@ -171,6 +181,19 @@ const CyclingTitle = ({
         {words[index]}
         <meshStandardMaterial roughness={1} metalness={0.5} color="#860111" />
       </Text>
+      {words.map((word) => (
+        <Text
+          key={word}
+          font={FONT}
+          fontSize={fontSize}
+          anchorX="center"
+          anchorY="middle"
+          visible={false}
+          onSync={(text) => measure(word, text)}
+        >
+          {word}
+        </Text>
+      ))}
     </group>
   );
 };

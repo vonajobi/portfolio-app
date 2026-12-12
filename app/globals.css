@@ -15,27 +15,10 @@
   }
 
 }
-@media (min-width: 768px) {
-  .mk-rs-section {
-    background: url(/assets/projects/paladone/initial_mk_rs.svg);
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-position: right;
-  }
-  .rdf-mrkt-section{
-    background: url(/assets/projects/paladone/ideation_4.svg);
-    background-size: cover;
-    background-repeat: no-repeat;
-  }
-}
-@media (max-width: 412px){
-  .overview{
-  background-image: url(/assets/projects/paladone/final_concept.svg);
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position: -40px center;
-  }
-  
+@theme inline {
+  --font-sans: var(--font-satoshi), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-departure), ui-monospace, monospace;
+  --font-display: var(--font-redaction), Georgia, serif;
 }
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

@@ -1,6 +1,5 @@
 import {FaRegHandPeace} from 'react-icons/fa'
 import { Socials } from '../../components/dom/socials';
-import DitherReveal from '../ditherReveal';
 
 export const DesktopHomepageOverlay = () => {
   return (
@@ -30,7 +29,7 @@ export const DesktopHomepageOverlay = () => {
                           font-bold
                           text-center
                           text-[3.8rem]
-                          font-mono
+                          font-display
                           tracking-widest
                           leading-none
                                             
@@ -56,15 +55,15 @@ export const DesktopHomepageOverlay = () => {
               <span className='text-[#cc99cc]'>j</span> 
               <span className='text-[#6699cc]'>O</span> 
               <span className='text-[#f2777a]'>b</span> 
-              <span className='text-[#99cc99]'>i.</span> 
+              <span className='text-[#99cc99]'>i</span> 
               <span className='text-[#7b7677]'>{`#]`}</span> 
             </span>    
           </div>
 
-          <p className='text-sm text-white/60 leading-relaxed'> Hi, I&apos;m Victoria <FaRegHandPeace className='inline' />. I like to design, code, and model objects and interactions. Checkout what I&apos;m building.
+          <p className='text-sm text-white/60 leading-relaxed mt-4'> Hi, I&apos;m Victoria <FaRegHandPeace className='inline' />. I like to design, code, and model objects and interactions. Checkout what I&apos;m building.
           </p> 
 
-          <div className="flex flex-col gap-6  z-20 mt-8 ">
+          <div className="flex flex-col gap-6  z-20 mt-6 ">
             <Socials />
           </div> 
       

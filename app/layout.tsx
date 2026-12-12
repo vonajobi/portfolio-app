@@ -1,7 +1,7 @@
 import "./globals.css";
 import { Inter } from 'next/font/google'
+import { satoshi, redaction, departure } from "./fonts"; 
 import { Navbar } from './components/dom/navBar'
-import { Footer } from './components/dom/footer'
 import React, { Suspense } from 'react';
 import { Metadata, Viewport } from "next";
 import Cursor from './components/dom/cursor'
@@ -28,7 +28,7 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
   return (
     <html lang="en">
       <body>      
-        <div className= {inter.className} >
+        <div className= {`${satoshi.variable} ${redaction.variable} ${departure.variable}`} >
           <Suspense fallback={null}>
             <Navbar />
           </Suspense>
@@ -44,7 +44,8 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
             <main className="flex grow
                             pt-14
                             lg:pt-20
-                            lg:px-10">
+                            lg:px-10
+                            font-sans">
               {children}
             </main>
           </div>

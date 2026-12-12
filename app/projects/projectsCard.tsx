@@ -1,9 +1,5 @@
 import Link from "next/link";
 import Interactions from "./interactions";
-import {JetBrains_Mono, Syne, Rubik_Mono_One, Unbounded, Trirong } from "next/font/google";
-
-const display = Trirong({ subsets: ["latin"], weight: "400" , style: "italic"})
-const mono = JetBrains_Mono({ subsets: ["latin"], weight: ["400", "500"] });
 
 
 export type Project = {
@@ -51,16 +47,16 @@ export default function ProjectCard({ project }: { project: Project }) {
             />
           )}
 
-          <div className={`${mono.className} text-[11px] w-fit px-2 uppercase tracking-widest text-white bg-black/40 rounded-sm`} style={{color: accent }}>
+          <div className={`font-mono text-[11px] w-fit px-2 uppercase tracking-widest text-white bg-black/40 rounded-sm`} style={{color: accent }}>
             {project.tags.join(" / ")}
           </div>
 
-          <h2 className={` text-xl tracking-wide text-white/80`}>
+          <h2 className={`font-sans tracking-wide  text-white/80`}>
              [{project.title}]
           </h2>
 
 
-          <p className="text-sm pb-2">{project.description}</p>
+          <p className="font-sans text-sm pb-2 -mt-2">{project.description}</p>
         </div>
       </Link>
     </Interactions>

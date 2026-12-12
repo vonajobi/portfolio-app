@@ -83,8 +83,8 @@ const Projects: React.FC<ProjectsComponentProps> = () => {
                                     className='md:w-125 md:h-70 rounded-lg '
                                 />
                                 }
-                                <h1 className='text-md '>{item.title}</h1>
-                                <p className='text-sm pb-2'>{item.description}</p>
+                                {/* <h1 className='text-md '>{item.title}</h1>
+                                <p className='text-sm pb-2'>{item.description}</p> */}
                             </div>               
                     </Link>
             </Interactions>

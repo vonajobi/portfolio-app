@@ -35,7 +35,7 @@ export const MobileHomepageOverlay = () => {
                         self-start
 
                         mb-2
-                        pl-4'>
+                        pl-7'>
               developer,<br/>
               designer,<br/>
               creative,
@@ -45,9 +45,9 @@ export const MobileHomepageOverlay = () => {
           </section>
 
       {/* SOCIAL / INFO */}
-      <section className="mt-auto py-6 text-sm space-y-2 text-white/60">
+      <section className="mt-auto mx-auto text-sm space-y-2 text-white/60">
         <div>Connect with me</div>
-        <div className="flex row gap-6">
+        <div className="flex flex-row justify-start gap-6">
           <Socials />
         </div>
       </section>
