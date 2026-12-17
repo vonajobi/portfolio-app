@@ -6,6 +6,7 @@ import lorenz from "./lorenz";
 import dettyDecember from "./detty-december";
 import hBlocks from "./h_blocks";
 import plcSummer from "./plc_summer";
+import logitech from "./logitech"
 
 export const projects: Project[] = [
   intuitivePaper, 
@@ -14,7 +15,8 @@ export const projects: Project[] = [
   crushies,
   hBlocks,
   dettyDecember,
-  plcSummer
+  plcSummer,
+  logitech
 
 ];
 

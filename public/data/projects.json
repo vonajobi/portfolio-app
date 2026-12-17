@@ -1,6 +1,18 @@
 [
     {
         
+        "_id": 8,
+        "title": "Logitech Next Gen Gamers",
+        "role": "CMD",
+        "tags": [" CMF", " Storytelling"],
+        "description": "Designing peripherals for the next-gen gamers.",
+        "link": "/projects/logitech",
+        "media": "/assets/projects/logitech/cover.webp",
+        "type": "image",
+        "category": "design"
+    },
+    {
+        
         "_id": 7,
         "title": "PLC Summer",
         "role": "3D Fabricator",
