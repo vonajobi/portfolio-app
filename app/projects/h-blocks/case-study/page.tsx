@@ -8,7 +8,7 @@ export const metadata = {
 };
 
 export default function CaseStudy() {
-  const p = getProject("paladone");
+  const p = getProject("h-blocks");
   if (!p) notFound();
 
   const meta: [string, string][] = [

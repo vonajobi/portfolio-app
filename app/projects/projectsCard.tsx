@@ -43,7 +43,7 @@ export default function ProjectCard({ project }: { project: Project }) {
               alt={project.title}
               loading="lazy"
               decoding="async"
-              className="md:w-125 md:h-70 rounded-lg object-cover"
+              className="aspect-video md:w-125 md:h-70 rounded-lg object-cover"
             />
           )}
 
